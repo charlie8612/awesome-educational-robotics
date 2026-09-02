@@ -1,0 +1,38 @@
+name: Suggest a resource
+description: Suggest an educational robotics resource for the list.
+title: "Add: "
+labels: [resource]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Educational value
+      description: What can a learner or teacher accomplish with this resource?
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Experience or evidence
+      description: Tell us how you evaluated or used the resource.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I verified that the URL works and is canonical.
+          required: true
+        - label: I disclosed any affiliation with this resource.
+          required: true
