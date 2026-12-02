@@ -169,6 +169,8 @@ Start by choosing the learner, then the least expensive platform that meets the 
 - [Awesome ROS](https://github.com/ps-micro/awesome-ros) — Curated Chinese and English ROS and robotics resources. 🟢 🌏 🤖
 - [Awesome Embodied AI CN](https://github.com/a-bo/awesome-embodied-ai-cn) — Chinese guide to embodied AI papers, courses, projects, datasets, and simulators. 🟢 🌏 🧠
 
+- [Botstest](https://botstest.com/) — Browse Chinese and English robotics learning roadmaps alongside robot model profiles, development tools, and datasets.
+
 ## Related awesome lists
 
 - [Awesome Robotics](https://github.com/kiloreux/awesome-robotics)
